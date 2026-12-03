@@ -1,0 +1,65 @@
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe.config
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).pdb
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.AssemblyReference.cache
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmGiris.resources
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmKitap.resources
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmMusteri.resources
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkil.resources
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkili.resources
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkiliSifre.resources
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.Properties.Resources.resources
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.GenerateResource.cache
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.CoreCompileInputs.cache
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).pdb
+C:\Users\Musap\source\repos\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe.config
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe.config
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).pdb
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.AssemblyReference.cache
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmGiris.resources
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmKitap.resources
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkil.resources
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkili.resources
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkiliSifre.resources
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.Properties.Resources.resources
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.GenerateResource.cache
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.CoreCompileInputs.cache
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).pdb
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe.config
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).pdb
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.AssemblyReference.cache
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmGiris.resources
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmKitap.resources
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmMusteri.resources
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkil.resources
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkili.resources
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkiliSifre.resources
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.Properties.Resources.resources
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.GenerateResource.cache
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.CoreCompileInputs.cache
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe
+F:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).pdb
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe.config
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\bin\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).pdb
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.AssemblyReference.cache
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmGiris.resources
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmKitap.resources
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkil.resources
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkili.resources
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmYetkiliSifre.resources
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.Properties.Resources.resources
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.GenerateResource.cache
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.CoreCompileInputs.cache
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).pdb
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).exe.config
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmEmanet.resources
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmEmanet.resources
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmZiyaretçi.resources
+D:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi).csproj.SuggestedBindingRedirects.cache
+E:\MUSAP_KURT\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\10ATP_3395_MusapKURT_(Kütüphane Yönetim Sistemi)\obj\Debug\_10ATP_3395_MusapKURT__Kütüphane_Yönetim_Sistemi_.frmZiyaretçiler.resources

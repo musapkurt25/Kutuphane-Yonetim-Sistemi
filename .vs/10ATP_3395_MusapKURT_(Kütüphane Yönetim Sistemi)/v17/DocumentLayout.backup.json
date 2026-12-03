@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|e:\\musap_kurt\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmemanet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmemanet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\classbaglanti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\classbaglanti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmyetkilisifre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmyetkilisifre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmyetkilisifre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmyetkilisifre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmemanet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmemanet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Musapkurt25@gmail.com\\Kurulum\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).exe.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmkitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmkitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmkitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmkitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmyetkili.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmyetkili.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmyetkili.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmyetkili.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\app2.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\app2.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\app1.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\app1.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmemanet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmemanet.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmmusteri.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmmusteri.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmkitap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F41B9A3C-6002-4B89-A430-68A11554A967}|10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).csproj|solutionrelative:10atp_3395_musapkurt_(k\u00FCt\u00FCphane y\u00F6netim sistemi)\\frmkitap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).exe.config",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Musapkurt25@gmail.com\\Kurulum\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).exe.config",
+              "ToolTip": "C:\\Program Files (x86)\\Musapkurt25@gmail.com\\Kurulum\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi).exe.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-10T19:23:16.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmEmanet.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T11:59:20.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmYetkiliSifre.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkiliSifre.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkiliSifre.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkiliSifre.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkiliSifre.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAswHkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:11:25.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Form1.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Form1.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T12:49:08.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmKitap.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.cs [Tasar\u0131m]",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T12:49:31.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "classBaglanti.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\classBaglanti.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\classBaglanti.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\classBaglanti.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\classBaglanti.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T12:52:15.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Form1.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Form1.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Form1.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Form1.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwFsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:05:21.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmYetkiliSifre.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkiliSifre.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkiliSifre.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkiliSifre.cs [Tasar\u0131m]",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkiliSifre.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T12:49:50.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmEmanet.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.cs [Tasar\u0131m]",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T18:59:16.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmKitap.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAADwv8QAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T17:11:07.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Program.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Program.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Program.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:17:50.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmMusteri.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.cs [Tasar\u0131m]",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T12:49:38.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmMusteri.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAkwLEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T15:03:07.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmYetkili.cs [Tasar\u0131m]",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkili.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkili.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkili.cs [Tasar\u0131m]",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkili.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T12:50:36.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmYetkili.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkili.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkili.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkili.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmYetkili.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAQwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T14:57:48.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "app1.manifest",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app1.manifest",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app1.manifest",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app1.manifest",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app1.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2026-06-10T19:25:00.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "app2.manifest",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app2.manifest",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app2.manifest",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app2.manifest",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app2.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2026-06-10T19:39:13.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "app.manifest",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app.manifest",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app.manifest",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app.manifest",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\app.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2026-06-10T19:00:16.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmEmanet.Designer.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.Designer.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.Designer.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.Designer.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmEmanet.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T12:17:49.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmMusteri.Designer.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.Designer.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.Designer.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.Designer.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmMusteri.Designer.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAWwJ4AAACSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T11:09:02.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmKitap.Designer.cs",
+              "DocumentMoniker": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.Designer.cs",
+              "RelativeDocumentMoniker": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.Designer.cs",
+              "ToolTip": "E:\\MUSAP_KURT\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.Designer.cs",
+              "RelativeToolTip": "10ATP_3395_MusapKURT_(K\u00FCt\u00FCphane Y\u00F6netim Sistemi)\\frmKitap.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T08:17:45.189Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 453,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
